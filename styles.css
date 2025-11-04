@@ -1,0 +1,237 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #90EE90, #3CB371);
+  color: #006400;
+  overflow-y: auto !important;
+  height: auto !important
+  overflow-x: hidden;
+}
+
+/* Hero section */
+.hero {
+  min-height: 100vh;
+  height:auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: visible;
+}
+
+
+
+/* Text content */
+
+/* Text content - UPDATE THIS BLOCK */
+
+.content {
+  background: rgba(255, 255, 255, 0.2); /* White with 20% opacity */
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px); /* Frosted glass effect */
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  /* --- KEY CHANGES BELOW --- */
+  max-width: 500px; /* Use max-width to allow shrinking */
+  width: 90%; /* Use a percentage width for responsiveness */
+  /* ------------------------- */
+  margin: 0 auto;
+  box-sizing: border-box; /* Add this to include padding in the width calculation */
+}
+
+.content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+.content h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Button style */
+button {
+  background-color: #066c3e;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #034e2a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Wave pattern */
+.waves {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  background: url('https://svgshare.com/i/15hL.svg') repeat-x;
+  background-size: cover;
+  animation: wave 10s linear infinite;
+  opacity: 0.9;
+}
+
+@keyframes wave {
+  from { background-position-x: 0; }
+  to { background-position-x: 1000px; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .content h1 { font-size: 1.8rem; }
+  .content h2 { font-size: 1.2rem; }
+  button { font-size: 1rem; padding: 10px 25px; }
+}
+
+/* Mobiles - ADD/UPDATE THIS WITHIN THE BLOCK */
+@media (max-width: 480px) {
+  /* ... existing styles ... */
+
+  .content {
+    padding: 25px; /* Reduce padding for smaller screens */
+  }
+
+  /* Reduce font sizes further if necessary */
+  .content h1 {
+    font-size: 1.5rem; 
+  }
+
+  .content h2 {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* ... existing styles ... */
+}	
+
+
+/* 🌿 FORMS PAGE */
+.forms-container {
+  width: 100%;
+  max-height:none;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #d7f0de, #b2dfbe);
+  text-align: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  overflow-y:auto;
+
+}
+
+.forms-container h2 {
+  color: #0f5228;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 🌿 LINK GRID */
+.links-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.links-container a {
+  display: block;
+  background: white;
+  color: #0f5228;
+  font-weight: 600;
+  padding: 15px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.25s ease-in-out;
+}
+
+.links-container a:hover {
+  background: #1b7c3a;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* 🌿 RESPONSIVE DESIGN */
+
+/* Tablets */
+@media (max-width: 768px) {
+  center {
+    width: 90%;
+    padding: 50px 30px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 12px 30px;
+  }
+
+  .links-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .links-container a {
+    width: 70%;
+    font-size: 16px;
+    margin-left: 50px;
+    padding: 25px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  center {
+    width: 95%;
+    padding: 40px 25px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+
+  button {
+    font-size: 0.95rem;
+    padding: 10px 25px;
+  }
+
+  .forms-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .links-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .links-container a {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
